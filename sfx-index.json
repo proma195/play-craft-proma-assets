@@ -1,1 +1,919 @@
-{"_how":"Copy url into game: new Audio(url).play(); loop music: a=new Audio(url);a.loop=true;a.play()","sfx":[{"n":"air-horn","use":"air horn blast","tags":"alert funny","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/air-horn.mp3"},{"n":"bruh","use":"bruh meme reaction","tags":"funny fail","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/bruh.mp3"},{"n":"car-crash","use":"car crash impact","tags":"racing crash","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/car-crash.mp3"},{"n":"car-honk","use":"car horn honk","tags":"racing car","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/car-honk.mp3"},{"n":"boing","use":"cartoon boing spring","tags":"funny jump","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/boing.mp3"},{"n":"cash-register","use":"cash register cha-ching","tags":"money shop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/cash-register.mp3"},{"n":"crickets","use":"night crickets ambience","tags":"night quiet","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/crickets.mp3"},{"n":"laugh","use":"crowd laugh","tags":"funny crowd","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/laugh.mp3"},{"n":"ding","use":"ding correct answer","tags":"correct reward","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/ding.mp3"},{"n":"dramatic-boom","use":"dramatic boom hit","tags":"shock impact","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/dramatic-boom.mp3"},{"n":"explosion","use":"big explosion blast","tags":"bomb blast","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/explosion.mp3"},{"n":"error-buzzer","use":"wrong answer buzzer","tags":"wrong fail","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/error-buzzer.mp3"},{"n":"oh-no","use":"oh no voice","tags":"funny fail","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/oh-no.mp3"},{"n":"siren","use":"police siren wail","tags":"police chase","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/siren.mp3"},{"n":"pop","use":"pop bubble click","tags":"ui pop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/pop.mp3"},{"n":"record-scratch","use":"record scratch stop","tags":"funny stop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/record-scratch.mp3"},{"n":"riser","use":"rising tension riser","tags":"suspense build","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/riser.mp3"},{"n":"lose","use":"sad trombone lose","tags":"lose fail","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/lose.mp3"},{"n":"shock-sting","use":"shock sting dun-dun","tags":"shock horror","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/shock-sting.mp3"},{"n":"slide-whistle-down","use":"slide whistle fall","tags":"fall funny","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/slide-whistle-down.mp3"},{"n":"slide-whistle-up","use":"slide whistle rise","tags":"rise funny","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/slide-whistle-up.mp3"},{"n":"win-fanfare","use":"victory fanfare jingle","tags":"win success","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/win-fanfare.mp3"},{"n":"vine-boom","use":"vine boom bass hit","tags":"shock meme","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/vine-boom.mp3"},{"n":"whoosh","use":"whoosh swipe air","tags":"move swipe","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/whoosh.mp3"},{"n":"wow","use":"wow amazed voice","tags":"surprise funny","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/wow.mp3"},{"n":"jump","use":"player jump","tags":"platformer move","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/jump.mp3"},{"n":"coin-pickup","use":"collect coin","tags":"pickup reward","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/coin-pickup.mp3"},{"n":"click","use":"button click","tags":"ui menu","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/click.mp3"},{"n":"ui-select","use":"menu select confirm","tags":"ui menu","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/ui-select.mp3"},{"n":"shoot","use":"gun shot","tags":"shooter weapon","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/shoot.mp3"},{"n":"laser","use":"laser gun zap","tags":"shooter sci-fi","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/laser.mp3"},{"n":"hit-punch","use":"punch hit impact","tags":"fight combat","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/hit-punch.mp3"},{"n":"hurt","use":"player hurt damage","tags":"damage pain","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/hurt.mp3"},{"n":"death","use":"character death","tags":"die game-over","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/death.mp3"},{"n":"powerup","use":"power up collect","tags":"upgrade bonus","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/powerup.mp3"},{"n":"level-up","use":"level up success","tags":"upgrade win","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/level-up.mp3"},{"n":"sword-swing","use":"sword swing whoosh","tags":"weapon fight","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/sword-swing.mp3"},{"n":"magic-spell","use":"magic spell cast","tags":"magic fantasy","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/magic-spell.mp3"},{"n":"bell","use":"bell ring ding","tags":"alert reward","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/bell.mp3"},{"n":"engine-start","use":"car engine start","tags":"racing car","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/engine-start.mp3"},{"n":"splash","use":"water splash","tags":"water swim","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/splash.mp3"},{"n":"footsteps","use":"running footsteps","tags":"move walk","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/footsteps.mp3"},{"n":"thunder","use":"thunder crack storm","tags":"weather horror","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/thunder.mp3"},{"n":"zombie-growl","use":"zombie growl monster","tags":"horror enemy","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/zombie-growl.mp3"},{"n":"scream","use":"scared scream","tags":"horror fear","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/scream.mp3"},{"n":"heartbeat","use":"heartbeat tension","tags":"horror suspense","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/heartbeat.mp3"},{"n":"door-open","use":"door opens creak","tags":"door enter","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/door-open.mp3"},{"n":"door-close","use":"door closes slam","tags":"door exit","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/door-close.mp3"},{"n":"chest-open","use":"treasure chest open","tags":"loot reward","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/chest-open.mp3"},{"n":"typing","use":"keyboard typing","tags":"computer text","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/typing.mp3"},{"n":"countdown-beep","use":"countdown beep timer","tags":"timer race","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/countdown-beep.mp3"},{"n":"applause","use":"crowd applause cheer","tags":"win crowd","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/applause.mp3"},{"n":"alarm","use":"alarm warning siren","tags":"alert danger","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/alarm.mp3"},{"n":"teleport","use":"teleport portal warp","tags":"magic sci-fi","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/teleport.mp3"},{"n":"shield","use":"shield block deflect","tags":"defense protect","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/shield.mp3"},{"n":"heal","use":"heal restore health","tags":"health magic","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/heal.mp3"},{"n":"bomb-fuse","use":"bomb fuse burning","tags":"bomb danger","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/bomb-fuse.mp3"},{"n":"rocket-launch","use":"rocket launch blast","tags":"space launch","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/rocket-launch.mp3"},{"n":"bounce","use":"ball bounce boing","tags":"bounce ball","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/bounce.mp3"},{"n":"glass-break","use":"glass shatter break","tags":"break crash","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/glass-break.mp3"},{"n":"eat","use":"eating bite chew","tags":"food eat","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/eat.mp3"},{"n":"drink","use":"drinking gulp potion","tags":"drink potion","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/drink.mp3"},{"n":"notification","use":"phone notification ding","tags":"alert message","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/notification.mp3"},{"n":"unlock","use":"unlock door key","tags":"key unlock","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/unlock.mp3"},{"n":"checkpoint","use":"checkpoint reached chime","tags":"save progress","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/checkpoint.mp3"},{"n":"race-beep","use":"race start beeps go","tags":"racing start","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/race-beep.mp3"},{"n":"skid","use":"car drift skid tires","tags":"racing drift","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/skid.mp3"},{"n":"sword-clash","use":"swords clash metal","tags":"fight weapon","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/sword-clash.mp3"},{"n":"arrow","use":"arrow shoot bow","tags":"weapon bow","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/arrow.mp3"},{"n":"fire","use":"fire flames burning","tags":"fire burn","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/fire.mp3"},{"n":"ice-freeze","use":"ice crack freeze","tags":"ice cold","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/ice-freeze.mp3"},{"n":"electric-zap","use":"electric shock zap","tags":"electric shock","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/electric-zap.mp3"},{"n":"gem-collect","use":"collect gem sparkle","tags":"pickup reward","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/gem-collect.mp3"},{"n":"game-over","use":"game over jingle","tags":"lose end","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/game-over.mp3"},{"n":"monster-roar","use":"monster roar beast","tags":"horror enemy","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/monster-roar.mp3"},{"n":"spring","use":"spring bounce sproing","tags":"jump bounce","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/spring.mp3"},{"n":"level-complete","use":"level complete jingle","tags":"win success\"\"\"","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/level-complete.mp3"}],"music":[{"n":"music-menu-calm","use":"calm menu background","tags":"menu calm loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-menu-calm.mp3"},{"n":"music-happy-platformer","use":"happy platformer level","tags":"happy fun loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-happy-platformer.mp3"},{"n":"music-racing-fast","use":"fast racing drive","tags":"racing fast loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-racing-fast.mp3"},{"n":"music-battle-intense","use":"intense battle fight","tags":"battle action loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-battle-intense.mp3"},{"n":"music-boss-fight","use":"boss fight battle","tags":"boss epic loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-boss-fight.mp3"},{"n":"music-horror-scary","use":"scary horror ambience","tags":"horror scary loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-horror-scary.mp3"},{"n":"music-sad-emotional","use":"sad emotional piano","tags":"sad calm loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-sad-emotional.mp3"},{"n":"music-puzzle-chill","use":"chill puzzle sneaky","tags":"puzzle chill loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-puzzle-chill.mp3"},{"n":"music-chiptune-retro","use":"retro 8-bit chiptune","tags":"retro arcade loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-chiptune-retro.mp3"},{"n":"music-space-scifi","use":"space sci-fi ambience","tags":"space scifi loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-space-scifi.mp3"},{"n":"music-epic-adventure","use":"epic adventure hero","tags":"epic adventure loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-epic-adventure.mp3"},{"n":"music-cute-casual","use":"cute casual funny","tags":"cute casual loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-cute-casual.mp3"},{"n":"music-mysterious","use":"mysterious detective mood","tags":"mystery dark loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-mysterious.mp3"},{"n":"music-dark-tension","use":"dark tension suspense","tags":"dark suspense loop","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-dark-tension.mp3"},{"n":"music-adventure-journey","use":"adventure journey quest","tags":"adventure quest loop\"\"\"","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-adventure-journey.mp3"}]}
+{
+ "_how": "Copy url into game: new Audio(url).play(); loop music: a=new Audio(url);a.loop=true;a.play()",
+ "sfx": [
+  {
+   "n": "air-horn",
+   "use": "air horn blast",
+   "tags": "alert funny",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/air-horn.mp3"
+  },
+  {
+   "n": "bruh",
+   "use": "bruh meme reaction",
+   "tags": "funny fail",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/bruh.mp3"
+  },
+  {
+   "n": "car-crash",
+   "use": "car crash impact",
+   "tags": "racing crash",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/car-crash.mp3"
+  },
+  {
+   "n": "car-honk",
+   "use": "car horn honk",
+   "tags": "racing car",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/car-honk.mp3"
+  },
+  {
+   "n": "boing",
+   "use": "cartoon boing spring",
+   "tags": "funny jump",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/boing.mp3"
+  },
+  {
+   "n": "cash-register",
+   "use": "cash register cha-ching",
+   "tags": "money shop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/cash-register.mp3"
+  },
+  {
+   "n": "crickets",
+   "use": "night crickets ambience",
+   "tags": "night quiet",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/crickets.mp3"
+  },
+  {
+   "n": "laugh",
+   "use": "crowd laugh",
+   "tags": "funny crowd",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/laugh.mp3"
+  },
+  {
+   "n": "ding",
+   "use": "ding correct answer",
+   "tags": "correct reward",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/ding.mp3"
+  },
+  {
+   "n": "dramatic-boom",
+   "use": "dramatic boom hit",
+   "tags": "shock impact",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/dramatic-boom.mp3"
+  },
+  {
+   "n": "explosion",
+   "use": "big explosion blast",
+   "tags": "bomb blast",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/explosion.mp3"
+  },
+  {
+   "n": "error-buzzer",
+   "use": "wrong answer buzzer",
+   "tags": "wrong fail",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/error-buzzer.mp3"
+  },
+  {
+   "n": "oh-no",
+   "use": "oh no voice",
+   "tags": "funny fail",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/oh-no.mp3"
+  },
+  {
+   "n": "siren",
+   "use": "police siren wail",
+   "tags": "police chase",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/siren.mp3"
+  },
+  {
+   "n": "pop",
+   "use": "pop bubble click",
+   "tags": "ui pop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/pop.mp3"
+  },
+  {
+   "n": "record-scratch",
+   "use": "record scratch stop",
+   "tags": "funny stop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/record-scratch.mp3"
+  },
+  {
+   "n": "riser",
+   "use": "rising tension riser",
+   "tags": "suspense build",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/riser.mp3"
+  },
+  {
+   "n": "lose",
+   "use": "sad trombone lose",
+   "tags": "lose fail",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/lose.mp3"
+  },
+  {
+   "n": "shock-sting",
+   "use": "shock sting dun-dun",
+   "tags": "shock horror",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/shock-sting.mp3"
+  },
+  {
+   "n": "slide-whistle-down",
+   "use": "slide whistle fall",
+   "tags": "fall funny",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/slide-whistle-down.mp3"
+  },
+  {
+   "n": "slide-whistle-up",
+   "use": "slide whistle rise",
+   "tags": "rise funny",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/slide-whistle-up.mp3"
+  },
+  {
+   "n": "win-fanfare",
+   "use": "victory fanfare jingle",
+   "tags": "win success",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/win-fanfare.mp3"
+  },
+  {
+   "n": "vine-boom",
+   "use": "vine boom bass hit",
+   "tags": "shock meme",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/vine-boom.mp3"
+  },
+  {
+   "n": "whoosh",
+   "use": "whoosh swipe air",
+   "tags": "move swipe",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/whoosh.mp3"
+  },
+  {
+   "n": "wow",
+   "use": "wow amazed voice",
+   "tags": "surprise funny",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/wow.mp3"
+  },
+  {
+   "n": "jump",
+   "use": "player jump",
+   "tags": "platformer move",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/jump.mp3"
+  },
+  {
+   "n": "coin-pickup",
+   "use": "collect coin",
+   "tags": "pickup reward",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/coin-pickup.mp3"
+  },
+  {
+   "n": "click",
+   "use": "button click",
+   "tags": "ui menu",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/click.mp3"
+  },
+  {
+   "n": "ui-select",
+   "use": "menu select confirm",
+   "tags": "ui menu",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/ui-select.mp3"
+  },
+  {
+   "n": "shoot",
+   "use": "gun shot",
+   "tags": "shooter weapon",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/shoot.mp3"
+  },
+  {
+   "n": "laser",
+   "use": "laser gun zap",
+   "tags": "shooter sci-fi",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/laser.mp3"
+  },
+  {
+   "n": "hit-punch",
+   "use": "punch hit impact",
+   "tags": "fight combat",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/hit-punch.mp3"
+  },
+  {
+   "n": "hurt",
+   "use": "player hurt damage",
+   "tags": "damage pain",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/hurt.mp3"
+  },
+  {
+   "n": "death",
+   "use": "character death",
+   "tags": "die game-over",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/death.mp3"
+  },
+  {
+   "n": "powerup",
+   "use": "power up collect",
+   "tags": "upgrade bonus",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/powerup.mp3"
+  },
+  {
+   "n": "level-up",
+   "use": "level up success",
+   "tags": "upgrade win",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/level-up.mp3"
+  },
+  {
+   "n": "sword-swing",
+   "use": "sword swing whoosh",
+   "tags": "weapon fight",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/sword-swing.mp3"
+  },
+  {
+   "n": "magic-spell",
+   "use": "magic spell cast",
+   "tags": "magic fantasy",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/magic-spell.mp3"
+  },
+  {
+   "n": "bell",
+   "use": "bell ring ding",
+   "tags": "alert reward",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/bell.mp3"
+  },
+  {
+   "n": "engine-start",
+   "use": "car engine start",
+   "tags": "racing car",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/engine-start.mp3"
+  },
+  {
+   "n": "splash",
+   "use": "water splash",
+   "tags": "water swim",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/splash.mp3"
+  },
+  {
+   "n": "footsteps",
+   "use": "running footsteps",
+   "tags": "move walk",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/footsteps.mp3"
+  },
+  {
+   "n": "thunder",
+   "use": "thunder crack storm",
+   "tags": "weather horror",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/thunder.mp3"
+  },
+  {
+   "n": "zombie-growl",
+   "use": "zombie growl monster",
+   "tags": "horror enemy",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/zombie-growl.mp3"
+  },
+  {
+   "n": "scream",
+   "use": "scared scream",
+   "tags": "horror fear",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/scream.mp3"
+  },
+  {
+   "n": "heartbeat",
+   "use": "heartbeat tension",
+   "tags": "horror suspense",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/heartbeat.mp3"
+  },
+  {
+   "n": "door-open",
+   "use": "door opens creak",
+   "tags": "door enter",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/door-open.mp3"
+  },
+  {
+   "n": "door-close",
+   "use": "door closes slam",
+   "tags": "door exit",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/door-close.mp3"
+  },
+  {
+   "n": "chest-open",
+   "use": "treasure chest open",
+   "tags": "loot reward",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/chest-open.mp3"
+  },
+  {
+   "n": "typing",
+   "use": "keyboard typing",
+   "tags": "computer text",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/typing.mp3"
+  },
+  {
+   "n": "countdown-beep",
+   "use": "countdown beep timer",
+   "tags": "timer race",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/countdown-beep.mp3"
+  },
+  {
+   "n": "applause",
+   "use": "crowd applause cheer",
+   "tags": "win crowd",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/applause.mp3"
+  },
+  {
+   "n": "alarm",
+   "use": "alarm warning siren",
+   "tags": "alert danger",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/alarm.mp3"
+  },
+  {
+   "n": "teleport",
+   "use": "teleport portal warp",
+   "tags": "magic sci-fi",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/teleport.mp3"
+  },
+  {
+   "n": "shield",
+   "use": "shield block deflect",
+   "tags": "defense protect",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/shield.mp3"
+  },
+  {
+   "n": "heal",
+   "use": "heal restore health",
+   "tags": "health magic",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/heal.mp3"
+  },
+  {
+   "n": "bomb-fuse",
+   "use": "bomb fuse burning",
+   "tags": "bomb danger",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/bomb-fuse.mp3"
+  },
+  {
+   "n": "rocket-launch",
+   "use": "rocket launch blast",
+   "tags": "space launch",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/rocket-launch.mp3"
+  },
+  {
+   "n": "bounce",
+   "use": "ball bounce boing",
+   "tags": "bounce ball",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/bounce.mp3"
+  },
+  {
+   "n": "glass-break",
+   "use": "glass shatter break",
+   "tags": "break crash",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/glass-break.mp3"
+  },
+  {
+   "n": "eat",
+   "use": "eating bite chew",
+   "tags": "food eat",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/eat.mp3"
+  },
+  {
+   "n": "drink",
+   "use": "drinking gulp potion",
+   "tags": "drink potion",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/drink.mp3"
+  },
+  {
+   "n": "notification",
+   "use": "phone notification ding",
+   "tags": "alert message",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/notification.mp3"
+  },
+  {
+   "n": "unlock",
+   "use": "unlock door key",
+   "tags": "key unlock",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/unlock.mp3"
+  },
+  {
+   "n": "checkpoint",
+   "use": "checkpoint reached chime",
+   "tags": "save progress",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/checkpoint.mp3"
+  },
+  {
+   "n": "race-beep",
+   "use": "race start beeps go",
+   "tags": "racing start",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/race-beep.mp3"
+  },
+  {
+   "n": "skid",
+   "use": "car drift skid tires",
+   "tags": "racing drift",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/skid.mp3"
+  },
+  {
+   "n": "sword-clash",
+   "use": "swords clash metal",
+   "tags": "fight weapon",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/sword-clash.mp3"
+  },
+  {
+   "n": "arrow",
+   "use": "arrow shoot bow",
+   "tags": "weapon bow",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/arrow.mp3"
+  },
+  {
+   "n": "fire",
+   "use": "fire flames burning",
+   "tags": "fire burn",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/fire.mp3"
+  },
+  {
+   "n": "ice-freeze",
+   "use": "ice crack freeze",
+   "tags": "ice cold",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/ice-freeze.mp3"
+  },
+  {
+   "n": "electric-zap",
+   "use": "electric shock zap",
+   "tags": "electric shock",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/electric-zap.mp3"
+  },
+  {
+   "n": "gem-collect",
+   "use": "collect gem sparkle",
+   "tags": "pickup reward",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/gem-collect.mp3"
+  },
+  {
+   "n": "game-over",
+   "use": "game over jingle",
+   "tags": "lose end",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/game-over.mp3"
+  },
+  {
+   "n": "monster-roar",
+   "use": "monster roar beast",
+   "tags": "horror enemy",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/monster-roar.mp3"
+  },
+  {
+   "n": "spring",
+   "use": "spring bounce sproing",
+   "tags": "jump bounce",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/spring.mp3"
+  },
+  {
+   "n": "level-complete",
+   "use": "level complete jingle",
+   "tags": "win success\"\"\"",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/level-complete.mp3"
+  },
+  {
+   "n": "car-engine-idle-loop",
+   "use": "car engine idle loop",
+   "tags": "car engine idle loop",
+   "dur_s": 5.0,
+   "size_kb": 79,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/car-engine-idle-loop.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/car-engine-idle-loop.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "car-engine-rev",
+   "use": "car engine rev",
+   "tags": "car engine rev",
+   "dur_s": 1.3,
+   "size_kb": 21,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/car-engine-rev.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/car-engine-rev.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "car-engine-start-real",
+   "use": "car engine start real",
+   "tags": "car engine start real",
+   "dur_s": 3.15,
+   "size_kb": 50,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/car-engine-start-real.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/car-engine-start-real.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "car-horn-real",
+   "use": "car horn real",
+   "tags": "car horn real",
+   "dur_s": 0.55,
+   "size_kb": 9,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/car-horn-real.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/car-horn-real.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "car-skid-stop",
+   "use": "car skid stop",
+   "tags": "car skid stop",
+   "dur_s": 2.11,
+   "size_kb": 33,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/car-skid-stop.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/car-skid-stop.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "car-tire-screech",
+   "use": "car tire screech",
+   "tags": "car tire screech",
+   "dur_s": 1.1,
+   "size_kb": 18,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/car-tire-screech.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/car-tire-screech.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "cloth-rustle",
+   "use": "cloth rustle",
+   "tags": "cloth rustle",
+   "dur_s": 0.66,
+   "size_kb": 11,
+   "license": "CC0-1.0",
+   "src": "Kenney Impact/RPG Audio kenney.nl",
+   "file": "sfx/cloth-rustle.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/cloth-rustle.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "coins-handle",
+   "use": "coins handle",
+   "tags": "coins handle",
+   "dur_s": 0.85,
+   "size_kb": 14,
+   "license": "CC0-1.0",
+   "src": "Kenney Impact/RPG Audio kenney.nl",
+   "file": "sfx/coins-handle.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/coins-handle.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "door-creak",
+   "use": "door creak",
+   "tags": "door creak",
+   "dur_s": 0.66,
+   "size_kb": 11,
+   "license": "CC0-1.0",
+   "src": "Kenney Impact/RPG Audio kenney.nl",
+   "file": "sfx/door-creak.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/door-creak.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "draw-knife",
+   "use": "draw knife",
+   "tags": "draw knife",
+   "dur_s": 0.4,
+   "size_kb": 7,
+   "license": "CC0-1.0",
+   "src": "Kenney Impact/RPG Audio kenney.nl",
+   "file": "sfx/draw-knife.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/draw-knife.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "footstep-concrete",
+   "use": "footstep concrete",
+   "tags": "footstep concrete",
+   "dur_s": 0.1,
+   "size_kb": 2,
+   "license": "CC0-1.0",
+   "src": "Kenney Impact/RPG Audio kenney.nl",
+   "file": "sfx/footstep-concrete.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/footstep-concrete.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "footstep-grass",
+   "use": "footstep grass",
+   "tags": "footstep grass",
+   "dur_s": 0.77,
+   "size_kb": 13,
+   "license": "CC0-1.0",
+   "src": "Kenney Impact/RPG Audio kenney.nl",
+   "file": "sfx/footstep-grass.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/footstep-grass.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "gun-distant-fire",
+   "use": "gun distant fire",
+   "tags": "gun distant fire",
+   "dur_s": 2.1,
+   "size_kb": 33,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/gun-distant-fire.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/gun-distant-fire.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "gun-echo-tail",
+   "use": "gun echo tail",
+   "tags": "gun echo tail",
+   "dur_s": 2.93,
+   "size_kb": 46,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/gun-echo-tail.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/gun-echo-tail.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "gun-pistol-real",
+   "use": "gun pistol real",
+   "tags": "gun pistol real",
+   "dur_s": 1.36,
+   "size_kb": 22,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/gun-pistol-real.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/gun-pistol-real.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "gun-revolver-heavy",
+   "use": "gun revolver heavy",
+   "tags": "gun revolver heavy",
+   "dur_s": 1.81,
+   "size_kb": 29,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/gun-revolver-heavy.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/gun-revolver-heavy.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "gun-shotgun-real",
+   "use": "gun shotgun real",
+   "tags": "gun shotgun real",
+   "dur_s": 1.91,
+   "size_kb": 31,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/gun-shotgun-real.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/gun-shotgun-real.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "gun-sniper-real",
+   "use": "gun sniper real",
+   "tags": "gun sniper real",
+   "dur_s": 2.01,
+   "size_kb": 32,
+   "license": "CC0-1.0",
+   "src": "real recordings: FreeFirearmsSFXLibrary/BigSoundBank via github.com/efoltyn/gta6 LICENSES.md",
+   "file": "sfx/gun-sniper-real.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/gun-sniper-real.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "impact-glass-heavy",
+   "use": "impact glass heavy",
+   "tags": "impact glass heavy",
+   "dur_s": 0.24,
+   "size_kb": 4,
+   "license": "CC0-1.0",
+   "src": "Kenney Impact/RPG Audio kenney.nl",
+   "file": "sfx/impact-glass-heavy.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/impact-glass-heavy.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "impact-metal-heavy",
+   "use": "impact metal heavy",
+   "tags": "impact metal heavy",
+   "dur_s": 0.16,
+   "size_kb": 3,
+   "license": "CC0-1.0",
+   "src": "Kenney Impact/RPG Audio kenney.nl",
+   "file": "sfx/impact-metal-heavy.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sfx/impact-metal-heavy.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  }
+ ],
+ "music": [
+  {
+   "n": "music-menu-calm",
+   "use": "calm menu background",
+   "tags": "menu calm loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-menu-calm.mp3"
+  },
+  {
+   "n": "music-happy-platformer",
+   "use": "happy platformer level",
+   "tags": "happy fun loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-happy-platformer.mp3"
+  },
+  {
+   "n": "music-racing-fast",
+   "use": "fast racing drive",
+   "tags": "racing fast loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-racing-fast.mp3"
+  },
+  {
+   "n": "music-battle-intense",
+   "use": "intense battle fight",
+   "tags": "battle action loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-battle-intense.mp3"
+  },
+  {
+   "n": "music-boss-fight",
+   "use": "boss fight battle",
+   "tags": "boss epic loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-boss-fight.mp3"
+  },
+  {
+   "n": "music-horror-scary",
+   "use": "scary horror ambience",
+   "tags": "horror scary loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-horror-scary.mp3"
+  },
+  {
+   "n": "music-sad-emotional",
+   "use": "sad emotional piano",
+   "tags": "sad calm loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-sad-emotional.mp3"
+  },
+  {
+   "n": "music-puzzle-chill",
+   "use": "chill puzzle sneaky",
+   "tags": "puzzle chill loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-puzzle-chill.mp3"
+  },
+  {
+   "n": "music-chiptune-retro",
+   "use": "retro 8-bit chiptune",
+   "tags": "retro arcade loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-chiptune-retro.mp3"
+  },
+  {
+   "n": "music-space-scifi",
+   "use": "space sci-fi ambience",
+   "tags": "space scifi loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-space-scifi.mp3"
+  },
+  {
+   "n": "music-epic-adventure",
+   "use": "epic adventure hero",
+   "tags": "epic adventure loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-epic-adventure.mp3"
+  },
+  {
+   "n": "music-cute-casual",
+   "use": "cute casual funny",
+   "tags": "cute casual loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-cute-casual.mp3"
+  },
+  {
+   "n": "music-mysterious",
+   "use": "mysterious detective mood",
+   "tags": "mystery dark loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-mysterious.mp3"
+  },
+  {
+   "n": "music-dark-tension",
+   "use": "dark tension suspense",
+   "tags": "dark suspense loop",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-dark-tension.mp3"
+  },
+  {
+   "n": "music-adventure-journey",
+   "use": "adventure journey quest",
+   "tags": "adventure quest loop\"\"\"",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-adventure-journey.mp3"
+  },
+  {
+   "n": "music-adventure-track",
+   "use": "music adventure track background music loop",
+   "tags": "bgm loop music adventure track",
+   "dur_s": 149.07,
+   "size_kb": 2330,
+   "license": "CC0-1.0",
+   "src": "OpenGameArt CC0 via github.com/zuujis-cc0/opengameart-music-70",
+   "file": "music/music-adventure-track.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-adventure-track.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "music-mysterious-theme",
+   "use": "music mysterious theme background music loop",
+   "tags": "bgm loop music mysterious theme",
+   "dur_s": 34.29,
+   "size_kb": 536,
+   "license": "CC0-1.0",
+   "src": "OpenGameArt CC0 via github.com/zuujis-cc0/opengameart-music-70",
+   "file": "music/music-mysterious-theme.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-mysterious-theme.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "music-mystical-town",
+   "use": "music mystical town background music loop",
+   "tags": "bgm loop music mystical town",
+   "dur_s": 73.14,
+   "size_kb": 1143,
+   "license": "CC0-1.0",
+   "src": "OpenGameArt CC0 via github.com/zuujis-cc0/opengameart-music-70",
+   "file": "music/music-mystical-town.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-mystical-town.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "music-night-drive",
+   "use": "music night drive background music loop",
+   "tags": "bgm loop music night drive",
+   "dur_s": 181.0,
+   "size_kb": 2829,
+   "license": "CC0-1.0",
+   "src": "OpenGameArt CC0 via github.com/zuujis-cc0/opengameart-music-70",
+   "file": "music/music-night-drive.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-night-drive.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "music-ninja-theme",
+   "use": "music ninja theme background music loop",
+   "tags": "bgm loop music ninja theme",
+   "dur_s": 164.0,
+   "size_kb": 2563,
+   "license": "CC0-1.0",
+   "src": "OpenGameArt CC0 via github.com/zuujis-cc0/opengameart-music-70",
+   "file": "music/music-ninja-theme.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-ninja-theme.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "music-ominous-groove",
+   "use": "music ominous groove background music loop",
+   "tags": "bgm loop music ominous groove",
+   "dur_s": 37.72,
+   "size_kb": 590,
+   "license": "CC0-1.0",
+   "src": "OpenGameArt CC0 via github.com/zuujis-cc0/opengameart-music-70",
+   "file": "music/music-ominous-groove.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-ominous-groove.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "music-once-in-a-while",
+   "use": "music once in a while background music loop",
+   "tags": "bgm loop music once in a while",
+   "dur_s": 106.89,
+   "size_kb": 1671,
+   "license": "CC0-1.0",
+   "src": "OpenGameArt CC0 via github.com/zuujis-cc0/opengameart-music-70",
+   "file": "music/music-once-in-a-while.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-once-in-a-while.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "music-orchestral-excitement",
+   "use": "music orchestral excitement background music loop",
+   "tags": "bgm loop music orchestral excitement",
+   "dur_s": 30.01,
+   "size_kb": 469,
+   "license": "CC0-1.0",
+   "src": "OpenGameArt CC0 via github.com/zuujis-cc0/opengameart-music-70",
+   "file": "music/music-orchestral-excitement.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-orchestral-excitement.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "music-organbox",
+   "use": "music organbox background music loop",
+   "tags": "bgm loop music organbox",
+   "dur_s": 24.01,
+   "size_kb": 376,
+   "license": "CC0-1.0",
+   "src": "OpenGameArt CC0 via github.com/zuujis-cc0/opengameart-music-70",
+   "file": "music/music-organbox.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-organbox.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  },
+  {
+   "n": "music-other-center",
+   "use": "music other center background music loop",
+   "tags": "bgm loop music other center",
+   "dur_s": 37.61,
+   "size_kb": 588,
+   "license": "CC0-1.0",
+   "src": "OpenGameArt CC0 via github.com/zuujis-cc0/opengameart-music-70",
+   "file": "music/music-other-center.mp3",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/music/music-other-center.mp3",
+   "hosting": "PENDING_GITHUB_UPLOAD"
+  }
+ ]
+}

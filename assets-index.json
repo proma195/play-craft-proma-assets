@@ -1,1 +1,1081 @@
-{"_how":"Load: new GLTFLoader().load(url,g=>{scene.add(g.scene);const m=new THREE.AnimationMixer(g.scene);g.animations.forEach(a=>m.clipAction(a).play())}) \u2014 pick anim by name from anims list.","_note":"url = direct CDN link, load from url","assets":[{"n":"duck","type":"animal","use":"duck prop","anims":[],"size_kb":118,"license":"CC-BY","src":"Khronos sample models","file":"models/duck.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/duck.glb"},{"n":"flamingo-animated","type":"animal","use":"animated flamingo","anims":["flamingo_flyA_"],"size_kb":76,"license":"free (three.js examples)","src":"three.js examples","file":"models/flamingo-animated.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/flamingo-animated.glb"},{"n":"fox-animated","type":"animal","use":"animated fox idle/walk/run","anims":["Survey","Walk","Run"],"size_kb":159,"license":"CC0","src":"Khronos sample models","file":"models/fox-animated.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/fox-animated.glb"},{"n":"horse-animated","type":"animal","use":"animated horse","anims":["horse_A_"],"size_kb":178,"license":"free (three.js examples)","src":"three.js examples","file":"models/horse-animated.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/horse-animated.glb"},{"n":"parrot-animated","type":"animal","use":"animated flying parrot","anims":["parrot_A_"],"size_kb":95,"license":"free (three.js examples)","src":"three.js examples","file":"models/parrot-animated.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/parrot-animated.glb"},{"n":"stork-animated","type":"animal","use":"animated stork bird","anims":["storkFly_B_"],"size_kb":75,"license":"free (three.js examples)","src":"three.js examples","file":"models/stork-animated.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/stork-animated.glb"},{"n":"character","type":"character","use":"character model","anims":["static","idle","walk","jump"],"size_kb":86,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/character.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/character.glb"},{"n":"enemy-flying","type":"character","use":"enemy flying model","anims":[],"size_kb":56,"license":"CC0","src":"Kenney (kenney-fps)","file":"models/enemy-flying.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/enemy-flying.glb"},{"n":"man-animated","type":"character","use":"animated man player","anims":["agree","headShake","idle","run","sad_pose","sneak_pose","walk"],"size_kb":953,"license":"free (three.js examples)","src":"three.js examples","file":"models/man-animated.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/man-animated.glb"},{"n":"man-walking","type":"character","use":"animated walking man","anims":["anim0"],"size_kb":479,"license":"CC-BY","src":"Khronos sample models","file":"models/man-walking.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/man-walking.glb"},{"n":"robot-animated","type":"character","use":"animated robot player/NPC","anims":["Dance","Death","Idle","Jump","No","Punch","Running","Sitting","Standing","ThumbsUp","Walking","WalkJump","Wave","Yes"],"size_kb":453,"license":"CC0","src":"three.js examples","file":"models/robot-animated.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/robot-animated.glb"},{"n":"soldier-animated","type":"character","use":"animated soldier enemy/player","anims":["Idle","Run","TPose","Walk"],"size_kb":985,"license":"free (three.js examples)","src":"three.js examples","file":"models/soldier-animated.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/soldier-animated.glb"},{"n":"woman-animated","type":"character","use":"animated woman player","anims":["SambaDance","TPose"],"size_kb":1520,"license":"free (three.js examples)","src":"three.js examples","file":"models/woman-animated.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/woman-animated.glb"},{"n":"building-garage","type":"env","use":"building garage model","anims":[],"size_kb":19,"license":"CC0","src":"Kenney (kenney-city)","file":"models/building-garage.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/building-garage.glb"},{"n":"building-small-a","type":"env","use":"building small a model","anims":[],"size_kb":39,"license":"CC0","src":"Kenney (kenney-city)","file":"models/building-small-a.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/building-small-a.glb"},{"n":"building-small-b","type":"env","use":"building small b model","anims":[],"size_kb":49,"license":"CC0","src":"Kenney (kenney-city)","file":"models/building-small-b.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/building-small-b.glb"},{"n":"building-small-c","type":"env","use":"building small c model","anims":[],"size_kb":68,"license":"CC0","src":"Kenney (kenney-city)","file":"models/building-small-c.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/building-small-c.glb"},{"n":"building-small-d","type":"env","use":"building small d model","anims":[],"size_kb":38,"license":"CC0","src":"Kenney (kenney-city)","file":"models/building-small-d.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/building-small-d.glb"},{"n":"road-corner","type":"env","use":"road corner model","anims":[],"size_kb":11,"license":"CC0","src":"Kenney (kenney-city)","file":"models/road-corner.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/road-corner.glb"},{"n":"road-intersection","type":"env","use":"road intersection model","anims":[],"size_kb":13,"license":"CC0","src":"Kenney (kenney-city)","file":"models/road-intersection.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/road-intersection.glb"},{"n":"road-split","type":"env","use":"road split model","anims":[],"size_kb":9,"license":"CC0","src":"Kenney (kenney-city)","file":"models/road-split.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/road-split.glb"},{"n":"road-straight","type":"env","use":"road straight model","anims":[],"size_kb":6,"license":"CC0","src":"Kenney (kenney-city)","file":"models/road-straight.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/road-straight.glb"},{"n":"road-straight-lightposts","type":"env","use":"road straight lightposts model","anims":[],"size_kb":18,"license":"CC0","src":"Kenney (kenney-city)","file":"models/road-straight-lightposts.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/road-straight-lightposts.glb"},{"n":"wall-high","type":"env","use":"wall high model","anims":[],"size_kb":20,"license":"CC0","src":"Kenney (kenney-fps)","file":"models/wall-high.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/wall-high.glb"},{"n":"wall-low","type":"env","use":"wall low model","anims":[],"size_kb":17,"license":"CC0","src":"Kenney (kenney-fps)","file":"models/wall-low.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/wall-low.glb"},{"n":"monster-animated","type":"monster","use":"animated monster/robot","anims":["anim0"],"size_kb":1180,"license":"CC-BY","src":"Khronos sample models","file":"models/monster-animated.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/monster-animated.glb"},{"n":"grass","type":"nature","use":"grass model","anims":[],"size_kb":4,"license":"CC0","src":"Kenney (kenney-city)","file":"models/grass.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/grass.glb"},{"n":"grass-small","type":"nature","use":"grass small model","anims":[],"size_kb":9,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/grass-small.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/grass-small.glb"},{"n":"grass-trees","type":"nature","use":"grass trees model","anims":[],"size_kb":37,"license":"CC0","src":"Kenney (kenney-city)","file":"models/grass-trees.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/grass-trees.glb"},{"n":"grass-trees-tall","type":"nature","use":"grass trees tall model","anims":[],"size_kb":46,"license":"CC0","src":"Kenney (kenney-city)","file":"models/grass-trees-tall.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/grass-trees-tall.glb"},{"n":"platform-grass-large-round","type":"nature","use":"platform grass large round model","anims":[],"size_kb":11,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/platform-grass-large-round.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform-grass-large-round.glb"},{"n":"platform-large-grass","type":"nature","use":"platform large grass model","anims":[],"size_kb":17,"license":"CC0","src":"Kenney (kenney-fps)","file":"models/platform-large-grass.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform-large-grass.glb"},{"n":"blaster","type":"prop","use":"blaster model","anims":[],"size_kb":58,"license":"CC0","src":"Kenney (kenney-fps)","file":"models/blaster.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/blaster.glb"},{"n":"brick","type":"prop","use":"brick model","anims":[],"size_kb":22,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/brick.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/brick.glb"},{"n":"brick-particle","type":"prop","use":"brick particle model","anims":[],"size_kb":6,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/brick-particle.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/brick-particle.glb"},{"n":"cloud","type":"prop","use":"cloud model","anims":[],"size_kb":23,"license":"CC0","src":"Kenney (kenney-fps)","file":"models/cloud.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/cloud.glb"},{"n":"coin","type":"prop","use":"coin model","anims":[],"size_kb":22,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/coin.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/coin.glb"},{"n":"decoration-empty","type":"prop","use":"decoration empty model","anims":[],"size_kb":54,"license":"CC0","src":"Kenney (kenney-racing)","file":"models/decoration-empty.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/decoration-empty.glb"},{"n":"dust","type":"prop","use":"dust model","anims":[],"size_kb":34,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/dust.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/dust.glb"},{"n":"flag","type":"prop","use":"flag model","anims":[],"size_kb":13,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/flag.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/flag.glb"},{"n":"pavement","type":"prop","use":"pavement model","anims":[],"size_kb":4,"license":"CC0","src":"Kenney (kenney-city)","file":"models/pavement.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/pavement.glb"},{"n":"pavement-fountain","type":"prop","use":"pavement fountain model","anims":[],"size_kb":14,"license":"CC0","src":"Kenney (kenney-city)","file":"models/pavement-fountain.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/pavement-fountain.glb"},{"n":"platform","type":"prop","use":"platform model","anims":[],"size_kb":13,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/platform.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform.glb"},{"n":"platform-falling","type":"prop","use":"platform falling model","anims":[],"size_kb":17,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/platform-falling.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform-falling.glb"},{"n":"platform-large","type":"prop","use":"platform large model","anims":[],"size_kb":24,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/platform-large.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform-large.glb"},{"n":"platform-medium","type":"prop","use":"platform medium model","anims":[],"size_kb":17,"license":"CC0","src":"Kenney (kenney-platformer)","file":"models/platform-medium.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform-medium.glb"},{"n":"track-bump","type":"prop","use":"track bump model","anims":[],"size_kb":17,"license":"CC0","src":"Kenney (kenney-racing)","file":"models/track-bump.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/track-bump.glb"},{"n":"track-finish","type":"prop","use":"track finish model","anims":[],"size_kb":24,"license":"CC0","src":"Kenney (kenney-racing)","file":"models/track-finish.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/track-finish.glb"},{"n":"track-straight","type":"prop","use":"track straight model","anims":[],"size_kb":11,"license":"CC0","src":"Kenney (kenney-racing)","file":"models/track-straight.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/track-straight.glb"},{"n":"glow-disc","type":"sprite","use":"glow circle sprite particle","anims":[],"size_kb":1,"license":"free (three.js examples)","src":"three.js examples","file":"sprites/glow-disc.png","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sprites/glow-disc.png"},{"n":"lensflare","type":"sprite","use":"lens flare / sun glow sprite","anims":[],"size_kb":64,"license":"free (three.js examples)","src":"three.js examples","file":"sprites/lensflare.png","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sprites/lensflare.png"},{"n":"spark","type":"sprite","use":"spark particle sprite","anims":[],"size_kb":2,"license":"free (three.js examples)","src":"three.js examples","file":"sprites/spark.png","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sprites/spark.png"},{"n":"brick","type":"texture","use":"brick wall texture","anims":[],"size_kb":319,"license":"free (three.js examples)","src":"three.js examples","file":"textures/brick.jpg","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/textures/brick.jpg"},{"n":"grass","type":"texture","use":"grass ground texture","anims":[],"size_kb":532,"license":"free (three.js examples)","src":"three.js examples","file":"textures/grass.jpg","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/textures/grass.jpg"},{"n":"sky-equirect","type":"texture","use":"360 sky background equirect","anims":[],"size_kb":220,"license":"free (three.js examples)","src":"three.js examples","file":"textures/sky-equirect.jpg","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/textures/sky-equirect.jpg"},{"n":"water","type":"texture","use":"water surface texture","anims":[],"size_kb":78,"license":"free (three.js examples)","src":"three.js examples","file":"textures/water.jpg","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/textures/water.jpg"},{"n":"wood","type":"texture","use":"wood floor texture","anims":[],"size_kb":108,"license":"free (three.js examples)","src":"three.js examples","file":"textures/wood.jpg","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/textures/wood.jpg"},{"n":"sports-car","type":"vehicle","use":"sports car racing","anims":[],"size_kb":1642,"license":"free (three.js examples)","src":"three.js examples","file":"models/sports-car.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/sports-car.glb"},{"n":"vehicle-motorcycle","type":"vehicle","use":"vehicle motorcycle model","anims":[],"size_kb":95,"license":"CC0","src":"Kenney (kenney-racing)","file":"models/vehicle-motorcycle.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/vehicle-motorcycle.glb"},{"n":"vehicle-truck-green","type":"vehicle","use":"vehicle truck green model","anims":[],"size_kb":102,"license":"CC0","src":"Kenney (kenney-racing)","file":"models/vehicle-truck-green.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/vehicle-truck-green.glb"},{"n":"vehicle-truck-purple","type":"vehicle","use":"vehicle truck purple model","anims":[],"size_kb":77,"license":"CC0","src":"Kenney (kenney-racing)","file":"models/vehicle-truck-purple.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/vehicle-truck-purple.glb"},{"n":"vehicle-truck-red","type":"vehicle","use":"vehicle truck red model","anims":[],"size_kb":90,"license":"CC0","src":"Kenney (kenney-racing)","file":"models/vehicle-truck-red.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/vehicle-truck-red.glb"},{"n":"vehicle-truck-yellow","type":"vehicle","use":"vehicle truck yellow model","anims":[],"size_kb":91,"license":"CC0","src":"Kenney (kenney-racing)","file":"models/vehicle-truck-yellow.glb","url":"https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/vehicle-truck-yellow.glb"}]}
+{
+ "_how": "Load: new GLTFLoader().load(url,g=>{scene.add(g.scene);const m=new THREE.AnimationMixer(g.scene);g.animations.forEach(a=>m.clipAction(a).play())}) \u2014 pick anim by name from anims list.",
+ "_note": "url = direct CDN link, load from url",
+ "assets": [
+  {
+   "n": "duck",
+   "type": "animal",
+   "use": "duck prop",
+   "anims": [],
+   "size_kb": 118,
+   "license": "CC-BY",
+   "src": "Khronos sample models",
+   "file": "models/duck.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/duck.glb"
+  },
+  {
+   "n": "flamingo-animated",
+   "type": "animal",
+   "use": "animated flamingo",
+   "anims": [
+    "flamingo_flyA_"
+   ],
+   "size_kb": 76,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "models/flamingo-animated.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/flamingo-animated.glb"
+  },
+  {
+   "n": "fox-animated",
+   "type": "animal",
+   "use": "animated fox idle/walk/run",
+   "anims": [
+    "Survey",
+    "Walk",
+    "Run"
+   ],
+   "size_kb": 159,
+   "license": "CC0",
+   "src": "Khronos sample models",
+   "file": "models/fox-animated.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/fox-animated.glb"
+  },
+  {
+   "n": "horse-animated",
+   "type": "animal",
+   "use": "animated horse",
+   "anims": [
+    "horse_A_"
+   ],
+   "size_kb": 178,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "models/horse-animated.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/horse-animated.glb"
+  },
+  {
+   "n": "parrot-animated",
+   "type": "animal",
+   "use": "animated flying parrot",
+   "anims": [
+    "parrot_A_"
+   ],
+   "size_kb": 95,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "models/parrot-animated.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/parrot-animated.glb"
+  },
+  {
+   "n": "stork-animated",
+   "type": "animal",
+   "use": "animated stork bird",
+   "anims": [
+    "storkFly_B_"
+   ],
+   "size_kb": 75,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "models/stork-animated.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/stork-animated.glb"
+  },
+  {
+   "n": "character",
+   "type": "character",
+   "use": "character model",
+   "anims": [
+    "static",
+    "idle",
+    "walk",
+    "jump"
+   ],
+   "size_kb": 86,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/character.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/character.glb"
+  },
+  {
+   "n": "enemy-flying",
+   "type": "character",
+   "use": "enemy flying model",
+   "anims": [],
+   "size_kb": 56,
+   "license": "CC0",
+   "src": "Kenney (kenney-fps)",
+   "file": "models/enemy-flying.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/enemy-flying.glb"
+  },
+  {
+   "n": "man-animated",
+   "type": "character",
+   "use": "animated man player",
+   "anims": [
+    "agree",
+    "headShake",
+    "idle",
+    "run",
+    "sad_pose",
+    "sneak_pose",
+    "walk"
+   ],
+   "size_kb": 953,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "models/man-animated.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/man-animated.glb"
+  },
+  {
+   "n": "man-walking",
+   "type": "character",
+   "use": "animated walking man",
+   "anims": [
+    "anim0"
+   ],
+   "size_kb": 479,
+   "license": "CC-BY",
+   "src": "Khronos sample models",
+   "file": "models/man-walking.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/man-walking.glb"
+  },
+  {
+   "n": "robot-animated",
+   "type": "character",
+   "use": "animated robot player/NPC",
+   "anims": [
+    "Dance",
+    "Death",
+    "Idle",
+    "Jump",
+    "No",
+    "Punch",
+    "Running",
+    "Sitting",
+    "Standing",
+    "ThumbsUp",
+    "Walking",
+    "WalkJump",
+    "Wave",
+    "Yes"
+   ],
+   "size_kb": 453,
+   "license": "CC0",
+   "src": "three.js examples",
+   "file": "models/robot-animated.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/robot-animated.glb"
+  },
+  {
+   "n": "soldier-animated",
+   "type": "character",
+   "use": "animated soldier enemy/player",
+   "anims": [
+    "Idle",
+    "Run",
+    "TPose",
+    "Walk"
+   ],
+   "size_kb": 985,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "models/soldier-animated.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/soldier-animated.glb"
+  },
+  {
+   "n": "woman-animated",
+   "type": "character",
+   "use": "animated woman player",
+   "anims": [
+    "SambaDance",
+    "TPose"
+   ],
+   "size_kb": 1520,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "models/woman-animated.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/woman-animated.glb"
+  },
+  {
+   "n": "building-garage",
+   "type": "env",
+   "use": "building garage model",
+   "anims": [],
+   "size_kb": 19,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/building-garage.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/building-garage.glb"
+  },
+  {
+   "n": "building-small-a",
+   "type": "env",
+   "use": "building small a model",
+   "anims": [],
+   "size_kb": 39,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/building-small-a.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/building-small-a.glb"
+  },
+  {
+   "n": "building-small-b",
+   "type": "env",
+   "use": "building small b model",
+   "anims": [],
+   "size_kb": 49,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/building-small-b.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/building-small-b.glb"
+  },
+  {
+   "n": "building-small-c",
+   "type": "env",
+   "use": "building small c model",
+   "anims": [],
+   "size_kb": 68,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/building-small-c.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/building-small-c.glb"
+  },
+  {
+   "n": "building-small-d",
+   "type": "env",
+   "use": "building small d model",
+   "anims": [],
+   "size_kb": 38,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/building-small-d.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/building-small-d.glb"
+  },
+  {
+   "n": "road-corner",
+   "type": "env",
+   "use": "road corner model",
+   "anims": [],
+   "size_kb": 11,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/road-corner.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/road-corner.glb"
+  },
+  {
+   "n": "road-intersection",
+   "type": "env",
+   "use": "road intersection model",
+   "anims": [],
+   "size_kb": 13,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/road-intersection.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/road-intersection.glb"
+  },
+  {
+   "n": "road-split",
+   "type": "env",
+   "use": "road split model",
+   "anims": [],
+   "size_kb": 9,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/road-split.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/road-split.glb"
+  },
+  {
+   "n": "road-straight",
+   "type": "env",
+   "use": "road straight model",
+   "anims": [],
+   "size_kb": 6,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/road-straight.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/road-straight.glb"
+  },
+  {
+   "n": "road-straight-lightposts",
+   "type": "env",
+   "use": "road straight lightposts model",
+   "anims": [],
+   "size_kb": 18,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/road-straight-lightposts.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/road-straight-lightposts.glb"
+  },
+  {
+   "n": "wall-high",
+   "type": "env",
+   "use": "wall high model",
+   "anims": [],
+   "size_kb": 20,
+   "license": "CC0",
+   "src": "Kenney (kenney-fps)",
+   "file": "models/wall-high.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/wall-high.glb"
+  },
+  {
+   "n": "wall-low",
+   "type": "env",
+   "use": "wall low model",
+   "anims": [],
+   "size_kb": 17,
+   "license": "CC0",
+   "src": "Kenney (kenney-fps)",
+   "file": "models/wall-low.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/wall-low.glb"
+  },
+  {
+   "n": "monster-animated",
+   "type": "monster",
+   "use": "animated monster/robot",
+   "anims": [
+    "anim0"
+   ],
+   "size_kb": 1180,
+   "license": "CC-BY",
+   "src": "Khronos sample models",
+   "file": "models/monster-animated.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/monster-animated.glb"
+  },
+  {
+   "n": "grass",
+   "type": "nature",
+   "use": "grass model",
+   "anims": [],
+   "size_kb": 4,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/grass.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/grass.glb"
+  },
+  {
+   "n": "grass-small",
+   "type": "nature",
+   "use": "grass small model",
+   "anims": [],
+   "size_kb": 9,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/grass-small.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/grass-small.glb"
+  },
+  {
+   "n": "grass-trees",
+   "type": "nature",
+   "use": "grass trees model",
+   "anims": [],
+   "size_kb": 37,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/grass-trees.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/grass-trees.glb"
+  },
+  {
+   "n": "grass-trees-tall",
+   "type": "nature",
+   "use": "grass trees tall model",
+   "anims": [],
+   "size_kb": 46,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/grass-trees-tall.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/grass-trees-tall.glb"
+  },
+  {
+   "n": "platform-grass-large-round",
+   "type": "nature",
+   "use": "platform grass large round model",
+   "anims": [],
+   "size_kb": 11,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/platform-grass-large-round.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform-grass-large-round.glb"
+  },
+  {
+   "n": "platform-large-grass",
+   "type": "nature",
+   "use": "platform large grass model",
+   "anims": [],
+   "size_kb": 17,
+   "license": "CC0",
+   "src": "Kenney (kenney-fps)",
+   "file": "models/platform-large-grass.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform-large-grass.glb"
+  },
+  {
+   "n": "blaster",
+   "type": "prop",
+   "use": "blaster model",
+   "anims": [],
+   "size_kb": 58,
+   "license": "CC0",
+   "src": "Kenney (kenney-fps)",
+   "file": "models/blaster.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/blaster.glb"
+  },
+  {
+   "n": "brick",
+   "type": "prop",
+   "use": "brick model",
+   "anims": [],
+   "size_kb": 22,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/brick.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/brick.glb"
+  },
+  {
+   "n": "brick-particle",
+   "type": "prop",
+   "use": "brick particle model",
+   "anims": [],
+   "size_kb": 6,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/brick-particle.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/brick-particle.glb"
+  },
+  {
+   "n": "cloud",
+   "type": "prop",
+   "use": "cloud model",
+   "anims": [],
+   "size_kb": 23,
+   "license": "CC0",
+   "src": "Kenney (kenney-fps)",
+   "file": "models/cloud.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/cloud.glb"
+  },
+  {
+   "n": "coin",
+   "type": "prop",
+   "use": "coin model",
+   "anims": [],
+   "size_kb": 22,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/coin.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/coin.glb"
+  },
+  {
+   "n": "decoration-empty",
+   "type": "prop",
+   "use": "decoration empty model",
+   "anims": [],
+   "size_kb": 54,
+   "license": "CC0",
+   "src": "Kenney (kenney-racing)",
+   "file": "models/decoration-empty.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/decoration-empty.glb"
+  },
+  {
+   "n": "dust",
+   "type": "prop",
+   "use": "dust model",
+   "anims": [],
+   "size_kb": 34,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/dust.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/dust.glb"
+  },
+  {
+   "n": "flag",
+   "type": "prop",
+   "use": "flag model",
+   "anims": [],
+   "size_kb": 13,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/flag.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/flag.glb"
+  },
+  {
+   "n": "pavement",
+   "type": "prop",
+   "use": "pavement model",
+   "anims": [],
+   "size_kb": 4,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/pavement.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/pavement.glb"
+  },
+  {
+   "n": "pavement-fountain",
+   "type": "prop",
+   "use": "pavement fountain model",
+   "anims": [],
+   "size_kb": 14,
+   "license": "CC0",
+   "src": "Kenney (kenney-city)",
+   "file": "models/pavement-fountain.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/pavement-fountain.glb"
+  },
+  {
+   "n": "platform",
+   "type": "prop",
+   "use": "platform model",
+   "anims": [],
+   "size_kb": 13,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/platform.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform.glb"
+  },
+  {
+   "n": "platform-falling",
+   "type": "prop",
+   "use": "platform falling model",
+   "anims": [],
+   "size_kb": 17,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/platform-falling.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform-falling.glb"
+  },
+  {
+   "n": "platform-large",
+   "type": "prop",
+   "use": "platform large model",
+   "anims": [],
+   "size_kb": 24,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/platform-large.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform-large.glb"
+  },
+  {
+   "n": "platform-medium",
+   "type": "prop",
+   "use": "platform medium model",
+   "anims": [],
+   "size_kb": 17,
+   "license": "CC0",
+   "src": "Kenney (kenney-platformer)",
+   "file": "models/platform-medium.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/platform-medium.glb"
+  },
+  {
+   "n": "track-bump",
+   "type": "prop",
+   "use": "track bump model",
+   "anims": [],
+   "size_kb": 17,
+   "license": "CC0",
+   "src": "Kenney (kenney-racing)",
+   "file": "models/track-bump.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/track-bump.glb"
+  },
+  {
+   "n": "track-finish",
+   "type": "prop",
+   "use": "track finish model",
+   "anims": [],
+   "size_kb": 24,
+   "license": "CC0",
+   "src": "Kenney (kenney-racing)",
+   "file": "models/track-finish.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/track-finish.glb"
+  },
+  {
+   "n": "track-straight",
+   "type": "prop",
+   "use": "track straight model",
+   "anims": [],
+   "size_kb": 11,
+   "license": "CC0",
+   "src": "Kenney (kenney-racing)",
+   "file": "models/track-straight.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/track-straight.glb"
+  },
+  {
+   "n": "glow-disc",
+   "type": "sprite",
+   "use": "glow circle sprite particle",
+   "anims": [],
+   "size_kb": 1,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "sprites/glow-disc.png",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sprites/glow-disc.png"
+  },
+  {
+   "n": "lensflare",
+   "type": "sprite",
+   "use": "lens flare / sun glow sprite",
+   "anims": [],
+   "size_kb": 64,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "sprites/lensflare.png",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sprites/lensflare.png"
+  },
+  {
+   "n": "spark",
+   "type": "sprite",
+   "use": "spark particle sprite",
+   "anims": [],
+   "size_kb": 2,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "sprites/spark.png",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/sprites/spark.png"
+  },
+  {
+   "n": "brick",
+   "type": "texture",
+   "use": "brick wall texture",
+   "anims": [],
+   "size_kb": 319,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "textures/brick.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/textures/brick.jpg"
+  },
+  {
+   "n": "grass",
+   "type": "texture",
+   "use": "grass ground texture",
+   "anims": [],
+   "size_kb": 532,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "textures/grass.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/textures/grass.jpg"
+  },
+  {
+   "n": "sky-equirect",
+   "type": "texture",
+   "use": "360 sky background equirect",
+   "anims": [],
+   "size_kb": 220,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "textures/sky-equirect.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/textures/sky-equirect.jpg"
+  },
+  {
+   "n": "water",
+   "type": "texture",
+   "use": "water surface texture",
+   "anims": [],
+   "size_kb": 78,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "textures/water.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/textures/water.jpg"
+  },
+  {
+   "n": "wood",
+   "type": "texture",
+   "use": "wood floor texture",
+   "anims": [],
+   "size_kb": 108,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "textures/wood.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/textures/wood.jpg"
+  },
+  {
+   "n": "sports-car",
+   "type": "vehicle",
+   "use": "sports car racing",
+   "anims": [],
+   "size_kb": 1642,
+   "license": "free (three.js examples)",
+   "src": "three.js examples",
+   "file": "models/sports-car.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/sports-car.glb"
+  },
+  {
+   "n": "vehicle-motorcycle",
+   "type": "vehicle",
+   "use": "vehicle motorcycle model",
+   "anims": [],
+   "size_kb": 95,
+   "license": "CC0",
+   "src": "Kenney (kenney-racing)",
+   "file": "models/vehicle-motorcycle.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/vehicle-motorcycle.glb"
+  },
+  {
+   "n": "vehicle-truck-green",
+   "type": "vehicle",
+   "use": "vehicle truck green model",
+   "anims": [],
+   "size_kb": 102,
+   "license": "CC0",
+   "src": "Kenney (kenney-racing)",
+   "file": "models/vehicle-truck-green.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/vehicle-truck-green.glb"
+  },
+  {
+   "n": "vehicle-truck-purple",
+   "type": "vehicle",
+   "use": "vehicle truck purple model",
+   "anims": [],
+   "size_kb": 77,
+   "license": "CC0",
+   "src": "Kenney (kenney-racing)",
+   "file": "models/vehicle-truck-purple.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/vehicle-truck-purple.glb"
+  },
+  {
+   "n": "vehicle-truck-red",
+   "type": "vehicle",
+   "use": "vehicle truck red model",
+   "anims": [],
+   "size_kb": 90,
+   "license": "CC0",
+   "src": "Kenney (kenney-racing)",
+   "file": "models/vehicle-truck-red.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/vehicle-truck-red.glb"
+  },
+  {
+   "n": "vehicle-truck-yellow",
+   "type": "vehicle",
+   "use": "vehicle truck yellow model",
+   "anims": [],
+   "size_kb": 91,
+   "license": "CC0",
+   "src": "Kenney (kenney-racing)",
+   "file": "models/vehicle-truck-yellow.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/vehicle-truck-yellow.glb"
+  },
+  {
+   "n": "adventure-touring-motorcycle",
+   "type": "vehicle",
+   "use": "adventure touring motorcycle",
+   "anims": [],
+   "size_kb": 2112,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/adventure-touring-motorcycle",
+   "file": "models/adventure-touring-motorcycle.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/adventure-touring-motorcycle.glb"
+  },
+  {
+   "n": "attack-helicopter",
+   "type": "vehicle",
+   "use": "attack helicopter",
+   "anims": [],
+   "size_kb": 1996,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/attack-helicopter",
+   "file": "models/attack-helicopter.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/attack-helicopter.glb"
+  },
+  {
+   "n": "black-and-white-police-car",
+   "type": "vehicle",
+   "use": "police cruiser chase/wanted",
+   "anims": [],
+   "size_kb": 1686,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/black-and-white-police-car",
+   "file": "models/black-and-white-police-car.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/black-and-white-police-car.glb"
+  },
+  {
+   "n": "black-suv",
+   "type": "vehicle",
+   "use": "heavy black SUV",
+   "anims": [],
+   "size_kb": 1873,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/black-suv",
+   "file": "models/black-suv.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/black-suv.glb"
+  },
+  {
+   "n": "blue-motocross-bike",
+   "type": "vehicle",
+   "use": "motocross dirt bike",
+   "anims": [],
+   "size_kb": 2714,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/blue-motocross-bike",
+   "file": "models/blue-motocross-bike.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/blue-motocross-bike.glb"
+  },
+  {
+   "n": "blue-pickup-truck",
+   "type": "vehicle",
+   "use": "pickup truck",
+   "anims": [],
+   "size_kb": 1867,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/blue-pickup-truck",
+   "file": "models/blue-pickup-truck.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/blue-pickup-truck.glb"
+  },
+  {
+   "n": "blue-sport-bike-motorcycle",
+   "type": "vehicle",
+   "use": "blue sport bike",
+   "anims": [],
+   "size_kb": 2370,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/blue-sport-bike-motorcycle",
+   "file": "models/blue-sport-bike-motorcycle.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/blue-sport-bike-motorcycle.glb"
+  },
+  {
+   "n": "city-transit-bus",
+   "type": "vehicle",
+   "use": "city bus",
+   "anims": [],
+   "size_kb": 1727,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/city-transit-bus",
+   "file": "models/city-transit-bus.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/city-transit-bus.glb"
+  },
+  {
+   "n": "cyberpunk-city-block",
+   "type": "env",
+   "use": "cyberpunk city block",
+   "anims": [],
+   "size_kb": 1792,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/cyberpunk-city-block",
+   "file": "models/cyberpunk-city-block.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/cyberpunk-city-block.glb"
+  },
+  {
+   "n": "electric-hypercar",
+   "type": "vehicle",
+   "use": "electric hypercar",
+   "anims": [],
+   "size_kb": 1494,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/electric-hypercar",
+   "file": "models/electric-hypercar.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/electric-hypercar.glb"
+  },
+  {
+   "n": "futuristic-skyscraper",
+   "type": "env",
+   "use": "futuristic skyscraper",
+   "anims": [],
+   "size_kb": 2370,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/futuristic-skyscraper",
+   "file": "models/futuristic-skyscraper.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/futuristic-skyscraper.glb"
+  },
+  {
+   "n": "gangster-in-pinstripe-suit",
+   "type": "character",
+   "use": "gangster/mafia NPC static",
+   "anims": [],
+   "size_kb": 1173,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/gangster-in-pinstripe-suit",
+   "file": "models/gangster-in-pinstripe-suit.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/gangster-in-pinstripe-suit.glb"
+  },
+  {
+   "n": "gt-race-car",
+   "type": "vehicle",
+   "use": "GT race car",
+   "anims": [],
+   "size_kb": 1895,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/gt-race-car",
+   "file": "models/gt-race-car.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/gt-race-car.glb"
+  },
+  {
+   "n": "jdm-tuner-sports-car",
+   "type": "vehicle",
+   "use": "JDM tuner drift car",
+   "anims": [],
+   "size_kb": 1829,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/jdm-tuner-sports-car",
+   "file": "models/jdm-tuner-sports-car.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/jdm-tuner-sports-car.glb"
+  },
+  {
+   "n": "military-transport-helicopter",
+   "type": "vehicle",
+   "use": "military transport helicopter",
+   "anims": [],
+   "size_kb": 1955,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/military-transport-helicopter",
+   "file": "models/military-transport-helicopter.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/military-transport-helicopter.glb"
+  },
+  {
+   "n": "naked-street-motorcycle",
+   "type": "vehicle",
+   "use": "naked street motorcycle",
+   "anims": [],
+   "size_kb": 1976,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/naked-street-motorcycle",
+   "file": "models/naked-street-motorcycle.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/naked-street-motorcycle.glb"
+  },
+  {
+   "n": "off-road-4x4-vehicle",
+   "type": "vehicle",
+   "use": "off-road 4x4",
+   "anims": [],
+   "size_kb": 2082,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/off-road-4x4-vehicle",
+   "file": "models/off-road-4x4-vehicle.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/off-road-4x4-vehicle.glb"
+  },
+  {
+   "n": "police-officer-character",
+   "type": "character",
+   "use": "police officer NPC static",
+   "anims": [],
+   "size_kb": 1310,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/police-officer-character",
+   "file": "models/police-officer-character.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/police-officer-character.glb"
+  },
+  {
+   "n": "police-patrol-boat",
+   "type": "vehicle",
+   "use": "police patrol boat",
+   "anims": [],
+   "size_kb": 1949,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/police-patrol-boat",
+   "file": "models/police-patrol-boat.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/police-patrol-boat.glb"
+  },
+  {
+   "n": "police-suv",
+   "type": "vehicle",
+   "use": "police SUV chase",
+   "anims": [],
+   "size_kb": 1564,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/police-suv",
+   "file": "models/police-suv.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/police-suv.glb"
+  },
+  {
+   "n": "realistic-female-character",
+   "type": "character",
+   "use": "MAIN HEROINE female, GTA-style generic, static mesh - rig via Mixamo/Blender",
+   "anims": [],
+   "size_kb": 1475,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/realistic-female-character",
+   "file": "models/realistic-female-character.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/realistic-female-character.glb"
+  },
+  {
+   "n": "realistic-male-character",
+   "type": "character",
+   "use": "MAIN HERO male, GTA-style generic, static mesh - rig via Mixamo/Blender for walk/run",
+   "anims": [],
+   "size_kb": 1490,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/realistic-male-character",
+   "file": "models/realistic-male-character.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/realistic-male-character.glb"
+  },
+  {
+   "n": "realistic-modern-car",
+   "type": "vehicle",
+   "use": "realistic modern sedan, traffic/drive",
+   "anims": [],
+   "size_kb": 1837,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/realistic-modern-car",
+   "file": "models/realistic-modern-car.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/realistic-modern-car.glb"
+  },
+  {
+   "n": "realistic-young-man",
+   "type": "character",
+   "use": "young man pedestrian NPC static",
+   "anims": [],
+   "size_kb": 1608,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/realistic-young-man",
+   "file": "models/realistic-young-man.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/realistic-young-man.glb"
+  },
+  {
+   "n": "red-sports-car",
+   "type": "vehicle",
+   "use": "red sports car racing",
+   "anims": [],
+   "size_kb": 1810,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/red-sports-car",
+   "file": "models/red-sports-car.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/red-sports-car.glb"
+  },
+  {
+   "n": "sci-fi-energy-blaster-pistol",
+   "type": "weapon",
+   "use": "energy blaster pistol",
+   "anims": [],
+   "size_kb": 1639,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/sci-fi-energy-blaster-pistol",
+   "file": "models/sci-fi-energy-blaster-pistol.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/sci-fi-energy-blaster-pistol.glb"
+  },
+  {
+   "n": "supercar",
+   "type": "vehicle",
+   "use": "supercar",
+   "anims": [],
+   "size_kb": 1774,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/supercar",
+   "file": "models/supercar.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/supercar.glb"
+  },
+  {
+   "n": "white-delivery-van",
+   "type": "vehicle",
+   "use": "delivery van",
+   "anims": [],
+   "size_kb": 1736,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/white-delivery-van",
+   "file": "models/white-delivery-van.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/white-delivery-van.glb"
+  },
+  {
+   "n": "woman-in-casual-clothes",
+   "type": "character",
+   "use": "woman pedestrian NPC static",
+   "anims": [],
+   "size_kb": 1528,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/woman-in-casual-clothes",
+   "file": "models/woman-in-casual-clothes.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/woman-in-casual-clothes.glb"
+  },
+  {
+   "n": "yellow-taxi-cab",
+   "type": "vehicle",
+   "use": "yellow taxi",
+   "anims": [],
+   "size_kb": 1877,
+   "license": "CC0-1.0",
+   "src": "Mint CC0 library mint.gg/free-3d-models/yellow-taxi-cab",
+   "file": "models/yellow-taxi-cab.glb",
+   "url": "https://cdn.jsdelivr.net/gh/proma195/play-craft-proma-assets@main/models/yellow-taxi-cab.glb"
+  }
+ ]
+}
