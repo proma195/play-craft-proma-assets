@@ -1,0 +1,25 @@
+name: delete-assets
+on:
+  push:
+    paths:
+      - ".github/workflows/delete-assets.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Delete listed files
+        run: |
+          echo "before models=$(ls models | wc -l) icons=$(ls icons | wc -l) sfx=$(ls sfx | wc -l)"
+          git rm -r -q icons
+          git rm -q models/sheru-boss.glb models/sheru-son.glb models/sheru-wife.glb models/sheru-bodyguard.glb models/sheru-gold-car.glb
+          git rm -q sfx/air-horn.mp3 sfx/boing.mp3 sfx/crickets.mp3 sfx/dramatic-boom.mp3 sfx/laugh.mp3 sfx/record-scratch.mp3 sfx/shock-sting.mp3 sfx/slide-whistle-down.mp3 sfx/slide-whistle-up.mp3
+          git rm -q .github/workflows/delete-assets.yml
+          echo "after models=$(ls models | wc -l) sfx=$(ls sfx | wc -l)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Delete sheru models, all icons, funny sfx (97 files)"
+          git push
